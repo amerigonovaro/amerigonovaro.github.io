@@ -5,6 +5,10 @@ title: Publications
 
 ## Publications
 
-### 2025
+### Preprints
+
+- Manildo, M., Novaro, A. (2026). **Bayesian nonparametric clustering of streaming football data**. [arXiv:2612.03880](https://arxiv.org/abs/2612.03880). <a href="https://arxiv.org/pdf/2612.03880" style="color:#c0392b; font-weight:bold;">[PDF]</a>
+
+### Conference proceedings
 
 - Novaro, A., Mazzuco, S. (2025). **Functional Approach to Understanding Characteristics and Intensities of Different Fundraising Campaigns**. In: di Bella, E., Gioia, V., Lagazio, C., Zaccarin, S. (eds) Statistics for Innovation IV. SIS 2025. Italian Statistical Society Series on Advances in Statistics. Springer.
