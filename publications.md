@@ -5,7 +5,7 @@ title: Publications
 
 ## Publications
 
-### Preprints
+### Preprints and submitted papers
 
 - Manildo, M., Novaro, A. (2026). **Bayesian nonparametric clustering of streaming football data**. [arXiv:2612.03880](https://arxiv.org/abs/2612.03880). <a href="https://arxiv.org/pdf/2612.03880" style="color:#c0392b; font-weight:bold;">[PDF]</a>
 
