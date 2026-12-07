@@ -7,6 +7,9 @@ title: Publications
 
 ### Preprints and submitted papers
 
+
+- Gaetan, C., Novaro, A., Roverato A. (2026). **Bi-directed graph models for multivariate distributions with Pareto margins**. [arXiv:2612.07526](https://arxiv.org/abs/2612.07526). <a href="https://arxiv.org/pdf/2612.07526" style="color:#c0392b; font-weight:bold;">[PDF]</a>
+
 - Manildo, M., Novaro, A. (2026). **Bayesian nonparametric clustering of streaming football data**. [arXiv:2612.03880](https://arxiv.org/abs/2612.03880). <a href="https://arxiv.org/pdf/2612.03880" style="color:#c0392b; font-weight:bold;">[PDF]</a>
 
 ### Conference proceedings
