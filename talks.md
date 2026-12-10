@@ -3,23 +3,6 @@ layout: default
 title: Talks
 ---
 
-<style>
-  h3 {
-    font-size: 1.05em;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #555;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 4px;
-    margin-top: 2em;
-  }
-  .talk-type {
-    color: #888;
-    font-size: 0.85em;
-    font-style: italic;
-  }
-</style>
-
 ## Talks
 
 ### 2026
