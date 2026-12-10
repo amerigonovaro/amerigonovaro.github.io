@@ -3,6 +3,18 @@ layout: default
 title: Talks
 ---
 
+<style>
+  h3 {
+    font-size: 1.05em;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 4px;
+    margin-top: 2em;
+  }
+</style>
+
 ## Talks
 
 ### 2026
@@ -20,6 +32,3 @@ title: Talks
 
 - **Poster Session — SIS 2025** (*Genoa, Italy*)  
   Presentation of the work *Functional Approach to Understanding Characteristics and Intensities of Different Fundraising Campaigns*, joint work with Stefano Mazzuco, at the SIS Conference on Statistics for Innovation, June 16–18, 2025.
-
-
-
