@@ -3,24 +3,6 @@ layout: default
 title: Publications
 ---
 
-<style>
-  h3 {
-    font-size: 1.05em;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #555;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 4px;
-    margin-top: 2em;
-  }
-  .pdf-link {
-    color: #c0392b;
-    font-weight: bold;
-    font-size: 0.85em;
-    text-decoration: none;
-  }
-</style>
-
 ## Publications
 
 ### Preprints and submitted papers
